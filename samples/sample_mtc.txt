@@ -1,0 +1,12 @@
+MILL TEST CERTIFICATE / MTC (FICTIONAL SAMPLE - demo format only, not a legal certificate)
+Supplier: Sample Metal Traders
+Certificate No: DEMO-MTC-9001
+Certificate Date: 2026-12-15
+Item Code: RAW-SS304-25
+Item: Raw Bar SS-304 25 mm (Sample)
+Grade: SS-304
+Size: 25 mm
+Heat No: H-DEMO-901
+Quantity: 500 kg
+Chemical Analysis: C 0.06, Cr 18.2, Ni 8.1, Mn 1.2 (demo values)
+Mechanical Properties: UTS 620 MPa, YS 310 MPa, hardness 210 HB (demo values)

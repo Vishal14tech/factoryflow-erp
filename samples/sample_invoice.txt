@@ -1,0 +1,18 @@
+TAX INVOICE (FICTIONAL SAMPLE - Demo Steel Industries demo data only)
+Supplier: Sample Metal Traders
+Customer: Demo Steel Industries
+Invoice No: DEMO-EXT-INV-9001
+Invoice Date: 2026-12-15
+Due Date: 2027-01-14
+PO No: PO-DEMO-9001
+Item Code: RAW-SS304-25
+Item: Raw Bar SS-304 25 mm (Sample)
+Grade: SS-304
+Size: 25 mm
+Heat No: H-DEMO-901
+Quantity: 500 kg
+Rate: 150
+Taxable Amount: 75000
+GST: 18%
+Tax Amount: 13500
+Grand Total: 88500

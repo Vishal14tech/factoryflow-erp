@@ -1,0 +1,3 @@
+code,name,supplier_type,contact,city,payment_terms
+SUP-DEMO-101,Demo Import Supplier One,Material,demo-import@example.com,Vadodara (Demo),30 days
+SUP-DEMO-102,Demo Import Supplier Two,Jobworker,,Surat (Demo),15 days
